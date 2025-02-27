@@ -1,7 +1,5 @@
 # 🚀 LinesCounter  
 
-LinesCounter es una herramienta diseñada para el **análisis de código fuente en Python**, proporcionando una visión clara del tamaño y estructura del código mediante el conteo de **líneas lógicas y físicas**.  
-
 ## 📊 Estimación y Métricas  
 
 Como parte de nuestro compromiso con la **calidad y escalabilidad** del proyecto, hemos implementado una metodología de análisis basada en **Puntos Función** y otras métricas clave.  
