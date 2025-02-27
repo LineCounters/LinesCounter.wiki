@@ -8,6 +8,7 @@ Para garantizar la **confiabilidad y calidad** de LinesCounter, hemos desarrolla
 
 ## 🛠️ Proceso de Validación  
 ✔️ Ejecución de **casos de prueba** para validar el correcto funcionamiento.  🔗 [📄 Ver Casos de Prueba](https://docs.google.com/document/d/1LHEdjxODHfXN3pdenYDZq4FSo8e1j_wyUREWTdy7mm4/edit?usp=sharing)
+
 ✔️ Generación de **reportes de prueba*.  🔗 [📄 Ver Reporte de pruebas](https://docs.google.com/document/d/1GrBj0zDPDgYwcKBNqENk7kGjvD6wbZvGiE1_6q9h4oY/edit?usp=sharing)
 
 ---  
