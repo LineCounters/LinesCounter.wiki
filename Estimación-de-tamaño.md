@@ -1,0 +1,1 @@
+Como parte de nuestro compromiso de asegurar la calidad de nuestro proyecto, hemos realizado la estimación del tamaño utilizando la metodología de ***Puntos Función***. Este enfoque permite evaluar la complejidad funcional del sistema y proporciona una base objetiva para la planificación y gestión del desarrollo.
