@@ -9,7 +9,7 @@ Como parte de nuestro compromiso con la **calidad y escalabilidad** del proyecto
 ✔️ **Métricas implementadas:**  
 - **Puntos Función**: Permite evaluar la **complejidad funcional** del sistema.  
 
-📑 **Acceso al Reporte de Estimación**  
+## 📑 **Acceso al Reporte de Estimación**  
 Consulta el **reporte detallado** de estimación de tamaño haciendo clic en el siguiente enlace:  
 
 🔗 [📄 Ver Reporte](https://docs.google.com/document/d/1in4IhsZyxzDEIe-gWkYyUAN0QVhgbEjPTlOdAo1JSWU/edit?usp=sharing)  
