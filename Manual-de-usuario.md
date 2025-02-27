@@ -1,5 +1,15 @@
-## LinesCounter
-LinesCounter es una herramienta que permite el análisis de código fuente en Python mediante el conteo de líneas lógicas y físicas. Una línea lógica es toda sentencia de código que Python interpreta y ejecuta como una sola instrucción. Es posible que una línea lógica tenga más de una línea física. Por otra parte, una línea física es toda línea de caracteres que termina con una secuencia de final de línea, excluyendo las líneas en blanco, los comentarios, los docstrings y las anotaciones. Es posible que una línea física contenga más de una línea lógica. 
+# 🚀 LinesCounter  
 
-## Acceso
-Puedes consultar el manual de usuario del proyecto LineCounters , haciendo click [aquí](https://docs.google.com/document/d/1GihX8pauWAOhFjfo9AKdjCnRygmnbzcY/edit?usp=sharing&rtpof=true&sd=true)
+**LinesCounter** es una herramienta diseñada para el análisis de código fuente en **Python**, permitiendo el conteo preciso de **líneas lógicas y físicas**.  
+
+📌 **Definiciones clave:**  
+- **Línea lógica**: Sentencia de código que **Python interpreta y ejecuta** como una única instrucción. Puede ocupar múltiples líneas físicas.  
+- **Línea física**: Línea de caracteres que termina con una **secuencia de fin de línea**, excluyendo líneas en blanco, comentarios, docstrings y anotaciones. Puede contener más de una línea lógica.  
+
+## 📑 Acceso al Manual de Usuario  
+Puedes consultar el **manual de usuario** del proyecto haciendo clic en el siguiente enlace:  
+
+🔗 [📄 Ver Manual de Usuario](https://docs.google.com/document/d/1GihX8pauWAOhFjfo9AKdjCnRygmnbzcY/edit?usp=sharing&rtpof=true&sd=true)  
+
+---  
+📌 _Optimiza tu código con un análisis preciso._ 🚀  
